@@ -1,0 +1,11 @@
+Measure,30-Year (360 payments),15-Year (180 payments),Difference (15-Year minus 30-Year)
+Loan principal,250000.0,250000.0,0.0
+Annual interest rate,5.10%,5.10%,0
+Monthly payment,1357.37,1990.03,632.66
+Total payments,488654.8,358205.68,-130449.12
+Total interest,238654.8,108205.68,-130449.12
+Principal repaid,250000.0,250000.0,0.0
+Ending balance,0.0,0.0,0.0
+Equity after 5 years,20104.51,63238.99,43134.48
+Equity after 10 years,46034.58,144802.41,98767.83
+Equity after 15 years,79478.28,250000.0,170521.72
